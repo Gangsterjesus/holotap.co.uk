@@ -5,17 +5,18 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [
     react(),
-    tailwindcss()
+    tailwindcss(),
   ],
+
   build: {
-    minify: 'esbuild',
     target: 'esnext',
+
     rollupOptions: {
       output: {
         manualChunks: {
-          html5qrcode: ['html5-qrcode']
-        }
-      }
-    }
-  }
+          html5qrcode: ['html5-qrcode'],
+        },
+      },
+    },
+  },
 })
